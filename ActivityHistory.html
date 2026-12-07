@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="local-guard.js"></script>
+    <script src="pageTransition.js"></script>
+    <title>Your everyday, on record. | AERA</title>
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <link rel="stylesheet" href="trackerShared.css" />
+    <link rel="stylesheet" href="ActivityHistory.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-page="history">
+    <div id="header-placeholder"></div>
+    <div id="tracker-nav-placeholder"></div>
+    <main class="tracker-main">
+      <p class="eyebrow">Tracker / Activity history</p>
+      <div class="page-heading">
+        <div>
+          <h1>Your everyday, on record.</h1>
+          <p class="subtitle">
+            Explore your logged activities, refine a detail or pick up where you left off.
+          </p>
+        </div>
+        <a class="btn primary" href="ActivityTracking.html">＋ &nbsp; Log activity</a>
+      </div>
+      <div class="stats">
+        <section class="card">
+          <p>Activities in selected period</p>
+          <strong id="activityCount">0</strong><span>Across all five categories</span>
+        </section>
+        <section class="card dark">
+          <p>Period footprint</p>
+          <strong id="periodFootprint">0 kg</strong
+          ><span id="periodTrend">Based on your logged activities</span>
+        </section>
+        <section class="card">
+          <p>Days logged</p>
+          <strong id="daysLogged">0</strong><span>A little consistency goes a long way</span>
+        </section>
+      </div>
+      <section class="card history-card">
+        <div class="history-filters">
+          <div class="field">
+            <label for="searchActivities">Search activities</label
+            ><input type="search" id="searchActivities" placeholder="Search by activity or note…" />
+          </div>
+          <div class="field">
+            <label for="period">Period</label
+            ><select id="period"></select>
+          </div>
+          <div class="field">
+            <label for="categoryFilter">Category</label
+            ><select id="categoryFilter">
+              <option value="">All categories</option>
+            </select>
+          </div>
+          <button class="btn" id="exportCsv">↓ &nbsp; Export CSV</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Activity</th>
+                <th>Category</th>
+                <th>CO₂e</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="historyRows"></tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <span class="small" id="pageSummary"></span>
+          <div id="pageButtons"></div>
+        </div>
+        <div class="notice" id="historyNotice" role="status"></div>
+      </section>
+      <p class="small history-footnote">
+        Editing or deleting a record updates your activity totals. Records are stored in this
+        browser.
+      </p>
+      <dialog id="activityDialog">
+        <h2>Activity details</h2>
+        <div id="activityDetails"></div>
+        <form method="dialog"><button class="btn">Close</button></form>
+      </dialog>
+      <dialog id="deleteDialog">
+        <h2>Delete this activity?</h2>
+        <p>This will remove the record and update your totals.</p>
+        <form method="dialog">
+          <button class="btn" value="cancel">Keep activity</button>
+          <button class="btn primary" value="delete">Delete activity</button>
+        </form>
+      </dialog>
+    </main>
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+    <script src="trackerNav.js"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="ActivityHistory.js"></script>
+  </body>
+</html>

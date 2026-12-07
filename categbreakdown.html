@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script src="local-guard.js"></script>
+    <script src="pageTransition.js"></script>
+    <title>Category Breakdown | AERA</title>
+    <link rel="icon" href="AeraIcon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <link rel="stylesheet" href="trackerShared.css" />
+    <link rel="stylesheet" href="categbreakdown.css" />
+  </head>
+  <body data-page="category-breakdown">
+    <div id="header-placeholder" data-load-header></div>
+
+    <nav class="tracker-nav" aria-label="Analytics navigation">
+      <div class="tracker-nav-inner">
+        <span class="tracker-label">
+          <span class="tracker-dot" aria-hidden="true"></span>ANALYTICS
+        </span>
+        <a href="overview.html" data-page="overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+          </svg>
+          <span>Overview</span>
+        </a>
+        <a href="categbreakdown.html" data-page="category-breakdown" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+            <path d="M22 12A10 10 0 0 0 12 2v10z" />
+          </svg>
+          <span>Category Breakdown</span>
+        </a>
+        <a href="emissiontrends.html" data-page="emission-trends">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+            <polyline points="16 7 22 7 22 13" />
+          </svg>
+          <span>Emission Trends</span>
+        </a>
+        <a href="footprinthistory.html" data-page="footprint-history">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2" />
+          </svg>
+          <span>Footprint History</span>
+        </a>
+        <a href="reports.html" data-page="reports">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 3h9l4 4v14H6z" />
+            <path d="M14 3v5h5M9 13h7M9 17h5" />
+          </svg>
+          <span>Reports</span>
+        </a>
+      </div>
+    </nav>
+
+    <main class="tracker-main">
+      <p class="eyebrow">Analytics / Category breakdown</p>
+      <div class="page-heading">
+        <div>
+          <h1>See what shapes your footprint.</h1>
+          <p class="subtitle">
+            Five everyday categories. A clearer view of where change can make a difference.
+          </p>
+        </div>
+        <div class="heading-controls">
+          <label class="sr-only" for="periodSelect">Reporting period</label>
+          <select id="periodSelect" class="period-select" aria-label="Reporting period"></select>
+          <div class="date-pill" aria-label="Today's date">
+            <svg
+              class="ic"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <time id="today"></time>
+          </div>
+        </div>
+      </div>
+
+      <div class="breakdown-grid">
+        <section class="card">
+          <h2>Your category mix</h2>
+          <p class="card-meta" id="mixMeta">0.0 kg CO₂e</p>
+          <div class="donut-wrap">
+            <div class="donut" id="donut">
+              <svg viewBox="0 0 260 260" id="svg" role="img" aria-label="Category emissions donut chart"></svg>
+              <div class="donut-center">
+                <strong id="cNum">0.0</strong>
+                <span id="cLbl">kg CO₂e</span>
+              </div>
+            </div>
+            <div class="legend" id="legend"></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Contributions, side by side</h2>
+          <p class="card-meta" id="barsMeta">Share of total emissions · %</p>
+          <div class="bars" id="bars"></div>
+        </section>
+      </div>
+
+      <section class="card details-card">
+        <h2>The details behind your impact</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Emissions</th>
+                <th>Share</th>
+                <th>vs. Previous Month</th>
+                <th>Activities</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="callout" id="insightBox">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M9 4l1.8 4.7L15.5 10.5 10.8 12.3 9 17l-1.8-4.7L2.5 10.5l4.7-1.8zM18 3v4M16 5h4M18 15v4M16 17h4" />
+        </svg>
+        <div>
+          <h3 id="insightTitle">Start logging to unlock category insights</h3>
+          <p id="insightBody">
+            Once you log activities in the Tracker, AERA will highlight which category shapes your footprint most.
+          </p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+
+    <div class="breakdown-tip" id="tip" role="status" aria-live="polite"></div>
+
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="categbreakdown.js"></script>
+  </body>
+</html>

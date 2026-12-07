@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="pageTransition.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Account settings · AERA</title>
+    <link rel="icon" href="AeraIcon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <script defer src="accountNav.js"></script>
+  </head>
+  <body data-page="account">
+    <div id="header-placeholder" data-load-header></div>
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <div id="account-navigation"></div>
+
+    <main class="main">
+      <div class="ph">
+        <div>
+          <div class="crumb">Account / Account settings</div>
+          <h1>Your account, your way.</h1>
+          <p class="sub">Manage your sign-in details<span data-member-only> and how AERA keeps in touch</span>.</p>
+        </div>
+        <button class="btn p" id="save" data-member-only>Save preferences</button>
+      </div>
+      <div class="grid">
+        <div class="col">
+          <section class="card">
+            <h2>Sign-in &amp; security</h2>
+            <div class="emrow">
+              <div class="fld" style="flex: 1; margin: 0">
+                <label for="ue">Email address</label>
+                <input id="ue" type="email" value="jamie.lee@email.com" />
+              </div>
+              <button class="btn" id="ub" type="button" data-member-only>Update email</button>
+            </div>
+            <div class="two" data-member-only>
+              <div class="fld">
+                <label for="cur">Current password</label>
+                <div class="pwd">
+                  <input
+                    id="cur"
+                    type="password"
+                    placeholder="Current password"
+                    autocomplete="current-password"
+                  />
+                  <button type="button" class="eyeb" data-eye aria-label="Show or hide password">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z" />
+                      <circle cx="12" cy="12" r="2.6" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="fld">
+                <label for="new">New password</label>
+                <div class="pwd">
+                  <input
+                    id="new"
+                    type="password"
+                    placeholder="Enter a new password"
+                    autocomplete="new-password"
+                  />
+                  <button type="button" class="eyeb" data-eye aria-label="Show or hide password">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z" />
+                      <circle cx="12" cy="12" r="2.6" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div data-admin-only hidden style="margin-top:18px">
+              <div class="two">
+                <div class="fld"><label for="adminCur">Current password</label><input id="adminCur" type="password" autocomplete="current-password" /></div>
+                <div class="fld"><label for="adminNew">New password</label><input id="adminNew" type="password" autocomplete="new-password" minlength="12" maxlength="128" /></div>
+              </div>
+              <p class="hint" style="margin:8px 0">Use 12 to 128 characters, including a number. You’ll sign in again after changing it.</p>
+              <p class="hint" id="adminPasswordStatus" role="status" aria-live="polite"></p>
+              <button class="btn s" id="adminChangePassword" type="button">Change admin password</button>
+            </div>
+            <div class="pwfoot" data-member-only>
+              <span class="hint" style="margin: 0">
+                Last changed <span data-bind="changed">September 12, 2026</span>
+              </span>
+              <button class="btn s" id="cp" type="button">Change password</button>
+            </div>
+          </section>
+          <section class="card" data-member-only>
+            <h2>Preferences</h2>
+            <div class="row">
+              <div>
+                <h3>Monthly footprint report</h3>
+                <p>A thoughtful summary of your progress, delivered by email.</p>
+              </div>
+              <input
+                class="sw"
+                type="checkbox"
+                data-k="report"
+                aria-label="Monthly footprint report"
+                checked
+              />
+            </div>
+            <div class="row">
+              <div>
+                <h3>Goal &amp; streak reminders</h3>
+                <p>A gentle nudge when it’s time to check in.</p>
+              </div>
+              <input
+                class="sw"
+                type="checkbox"
+                data-k="reminders"
+                aria-label="Goal &amp; streak reminders"
+                checked
+              />
+            </div>
+            <div class="row">
+              <div>
+                <h3>Community updates</h3>
+                <p>News about challenges and achievements.</p>
+              </div>
+              <input class="sw" type="checkbox" data-k="community" aria-label="Community updates" />
+            </div>
+            <div class="two" style="padding-top: 26px; border-top: 1px solid var(--ln)">
+              <div class="fld">
+                <label>Language</label>
+                <div class="sel">
+                  <select data-k="lang">
+                    <option selected>English</option>
+                  </select>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+              </div>
+              <div class="fld">
+                <label>Time zone</label>
+                <div class="sel">
+                  <select data-k="tz">
+                    <option selected>Philippine Time (UTC+08:00)</option>
+                  </select>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <aside class="col">
+          <section class="card dev">
+            <h2 style="font-size: 21px; font-weight: 500">Your devices</h2>
+            <p id="accountSyncNote" hidden>Accounts are now stored on the AERA server. To sync an account created before this update, sign out here, then sign in again while online.</p>
+            <span class="chip" style="margin-top: 18px">Session active</span>
+            <h3 data-dev="title">Mac</h3>
+            <p>
+              <span data-dev="browser">Chrome</span> on <span data-dev="os">macOS</span><br />Last
+              active just now
+            </p>
+            <button class="btn s" id="so" type="button">Sign out of other devices</button>
+          </section>
+          <div class="note" data-member-only>
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M5 9h11v5a4 4 0 01-4 4H9a4 4 0 01-4-4zM16 10h1.5a2.5 2.5 0 010 5H16M8 3v3M12 3v3"
+              />
+            </svg>
+            <div>
+              <h3>Need a break?</h3>
+              <p>You can pause reminders without losing your progress.</p>
+            </div>
+          </div>
+          <section class="card dev" data-member-only data-user-only>
+            <h2 style="font-size: 21px; font-weight: 500; margin-bottom: 22px">
+              Account management
+            </h2>
+            <p>Permanently delete your AERA account. This cannot be undone.</p>
+            <button class="del" id="del" type="button" style="display: inline-block; margin-top: 20px">
+              Delete my account
+              <svg
+                viewBox="0 0 24 24"
+                width="11"
+                height="11"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17L17 7M8 7h9v9" />
+              </svg>
+            </button>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="location-data.js?v=20261205-registration-location"></script>
+    <script src="app.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+  </body>
+</html>

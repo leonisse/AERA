@@ -1,0 +1,61 @@
+                                                                            
+.step-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.step-title .badge {
+  font-size: 12px;
+  letter-spacing: 0;
+}
+.category-tabs .category-tab {
+  border: 0;
+  background: var(--paper);
+  border-radius: 11px;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+}
+.category-tabs .category-tab[aria-selected="true"] {
+  background: var(--pale);
+}
+#stepDescription {
+  margin: 24px 0;
+}
+.breakdown-item {
+  margin-bottom: 20px;
+}
+.breakdown-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.bar {
+  height: 8px;
+  background: var(--pale);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.bar span {
+  height: 100%;
+  display: block;
+  border-radius: 10px;
+  background: var(--green);
+}
+.breakdown-item:nth-child(2) .bar span {
+  background: #d8d5c7;
+}
+.breakdown-item:nth-child(3) .bar span {
+  background: #b5c99b;
+}
+.breakdown-item:nth-child(4) .bar span {
+  background: #83a477;
+}
+.breakdown-item:nth-child(5) .bar span {
+  background: #c6ac82;
+}
+#calculatorNotice {
+  margin-bottom: 0;
+}

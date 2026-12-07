@@ -1,0 +1,20 @@
+Options -Indexes
+RewriteEngine On
+
+                                                                             
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+                                                                       
+RewriteRule ^(?:\.env|config\.php|data(?:/|$)|resources-seed\.json)(?:$|/) - [F,L,NC]
+RewriteRule ^uploads/([a-f0-9]{32}\.(?:jpg|png|webp))$ api.php?media=$1 [L,NC,QSA]
+RewriteRule ^api(?:/.*)?$ api.php [L,QSA]
+
+<FilesMatch "^(?:\.env(?:\..*)?|config\.php|resources-seed\.json)$">
+  Require all denied
+</FilesMatch>
+
+                                                                                      
+<FilesMatch "\.(?:js|css)$">
+  Require all granted
+</FilesMatch>

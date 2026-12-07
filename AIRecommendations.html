@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="pageTransition.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>AIRecommendations | AERA</title>
+    <link rel="icon" href="AeraIcon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <link rel="stylesheet" href="trackerShared.css" />
+    <link rel="stylesheet" href="AIRecommendations.css" />
+  </head>
+  <body data-page="recommendations">
+    <div id="header-placeholder" data-load-header></div>
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+
+    <nav class="tracker-nav" aria-label="AERA AI navigation">
+      <div class="tracker-nav-inner">
+        <span class="tracker-label">
+          <span class="tracker-dot" aria-hidden="true"></span>AERA AI
+        </span>
+        <a href="AIChat.html" data-section="chat">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 15a3 3 0 0 1-3 3H8l-5 4V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3zM7 9h10M7 13h6" />
+          </svg>
+          <span>Chat</span>
+        </a>
+        <a href="AIRecommendations.html" data-section="recommendations" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z" />
+          </svg>
+          <span>Recommendations</span>
+        </a>
+        <a href="voice-command.html" data-section="voice">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="9" y="2" width="6" height="12" rx="3" />
+            <path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8" />
+          </svg>
+          <span>Voice command</span>
+        </a>
+      </div>
+    </nav>
+
+    <main class="tracker-main">
+      <p class="eyebrow">AERA AI / Recommendations</p>
+      <div class="page-heading">
+        <div>
+          <h1>Small changes, chosen for you.</h1>
+          <p class="subtitle" id="recSubtitle">
+            Practical ideas informed by your logged activities and everyday habits.
+          </p>
+        </div>
+        <button class="btn refresh-btn" id="refreshBtn" type="button">
+          <svg
+            class="ic"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+            <polyline points="21 3 21 9 15 9" />
+          </svg>
+          Refresh suggestions
+        </button>
+      </div>
+
+      <aside class="callout rec-banner">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M9 4l1.8 4.7L15.5 10.5 10.8 12.3 9 17l-1.8-4.7L2.5 10.5l4.7-1.8zM18 3v4M16 5h4M18 15v4M16 17h4" />
+        </svg>
+        <div>
+          <h3 id="bannerTitle">Your lighter routine starts here</h3>
+          <p id="bannerBody">
+            Log activities in the Tracker to tailor these ideas to your monthly footprint.
+          </p>
+        </div>
+      </aside>
+
+      <div class="rec-toolbar">
+        <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Recommendation filters">
+          <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">
+            For you
+          </button>
+          <button type="button" class="filter-tab" data-filter="saved" role="tab" aria-selected="false">
+            Saved <span id="savedCount"></span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="progress" role="tab" aria-selected="false">
+            In progress <span id="progressCount"></span>
+          </button>
+        </div>
+        <span class="rec-meta" id="recMeta">Based on 0 activities</span>
+      </div>
+
+      <section class="rec-grid" id="recGrid" aria-live="polite"></section>
+
+      <section class="card talk-card">
+        <div>
+          <h2>Want a plan that feels more like you?</h2>
+          <p class="muted">
+            Tell AERA AI about your schedule, budget or preferences. We’ll explore a more practical next step together.
+          </p>
+        </div>
+        <a class="btn talk-btn" href="AIChat.html">
+          <svg
+            class="ic"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 15a3 3 0 0 1-3 3H8l-5 4V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3z" />
+          </svg>
+          Talk it through
+        </a>
+      </section>
+
+      <p class="small rec-disclaimer">
+        Estimated savings depend on your starting habits, local factors and how often you make each change.
+      </p>
+    </main>
+
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+
+    <div class="rec-toast" id="recToast" role="status" aria-live="polite"></div>
+
+    <script src="aiBubble.js"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="AIRecommendations.js?v=20261204-ai1"></script>
+    
+  </body>
+</html>

@@ -1,0 +1,457 @@
+                                                                                    
+:root {
+  color-scheme: light;
+  --track: #f1ede3;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ic {
+  display: inline-block;
+  vertical-align: -2px;
+  flex-shrink: 0;
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes donutPopIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.tracker-main .eyebrow {
+  animation: fadeUpIn 0.45s var(--ease-out) both;
+}
+
+.tracker-main .page-heading {
+  animation: fadeUpIn 0.5s var(--ease-out) 0.06s both;
+}
+
+.breakdown-grid .card:nth-child(1) {
+  animation: fadeUpIn 0.55s var(--ease-out) 0.12s both;
+}
+
+.breakdown-grid .card:nth-child(2) {
+  animation: fadeUpIn 0.55s var(--ease-out) 0.18s both;
+}
+
+.details-card {
+  margin-top: 24px;
+  animation: fadeUpIn 0.55s var(--ease-out) 0.24s both;
+}
+
+.tracker-main .callout {
+  animation: fadeUpIn 0.55s var(--ease-out) 0.3s both;
+  transition:
+    transform 0.22s var(--ease-out),
+    box-shadow 0.22s var(--ease-out),
+    background-color 0.22s ease;
+}
+
+.tracker-main .card {
+  transition:
+    transform 0.22s var(--ease-out),
+    box-shadow 0.22s var(--ease-out),
+    border-color 0.22s ease;
+}
+
+@media (hover: hover) {
+  .tracker-main .card:hover {
+    transform: translateY(-2px);
+    border-color: #c8d9bf;
+    box-shadow: 0 10px 26px rgba(33, 63, 52, 0.07);
+  }
+
+  .tracker-main .callout:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(49, 105, 78, 0.1);
+  }
+}
+
+.heading-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.period-select,
+.date-pill {
+  min-height: 46px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 500;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s var(--ease-out),
+    background-color 0.2s ease;
+}
+
+.period-select {
+  cursor: pointer;
+}
+
+.date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.period-select:hover,
+.date-pill:hover {
+  border-color: var(--green);
+  box-shadow: 0 4px 12px rgba(33, 63, 52, 0.06);
+  transform: translateY(-1px);
+}
+
+.period-select:focus {
+  border-color: var(--green);
+}
+
+.breakdown-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.breakdown-grid .card h2 {
+  margin-bottom: 4px;
+}
+
+.card-meta {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.donut-wrap {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.donut {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  flex: none;
+  animation: donutPopIn 0.6s var(--ease-out) 0.18s both;
+}
+
+.donut svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.donut path,
+.donut circle.donut-ring {
+  fill: none;
+  stroke-width: 28;
+  cursor: pointer;
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    stroke-width 0.25s ease,
+    opacity 0.25s ease,
+    filter 0.25s ease;
+}
+
+.donut circle.donut-empty {
+  fill: none;
+  stroke: var(--track);
+  stroke-width: 28;
+}
+
+.donut.hl path,
+.donut.hl circle.donut-ring {
+  opacity: 0.38;
+}
+
+.donut.hl path.act,
+.donut.hl circle.donut-ring.act {
+  opacity: 1;
+  stroke-width: 34;
+  transform: translate(var(--dx, 0px), var(--dy, 0px));
+  filter: drop-shadow(0 8px 10px rgba(33, 63, 52, 0.24));
+}
+
+.donut-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.donut-center strong {
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: -1.4px;
+  line-height: 1.05;
+  color: var(--ink);
+  transition: transform 0.2s var(--ease-out);
+}
+
+.donut.hl .donut-center strong {
+  transform: scale(1.04);
+}
+
+.donut-center span {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.legend {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    background-color 0.18s ease,
+    transform 0.18s var(--ease-out);
+}
+
+.legend-item:hover,
+.legend-item.act {
+  background: var(--pale);
+  transform: translateX(4px);
+}
+
+.legend-item i,
+.cat-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: transform 0.18s var(--ease-out);
+}
+
+.legend-item:hover i,
+.legend-item.act i {
+  transform: scale(1.25);
+}
+
+.legend-item em {
+  margin-left: auto;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.bars {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 122px minmax(0, 1fr) 48px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    background-color 0.18s ease,
+    transform 0.18s var(--ease-out);
+}
+
+.bar-row:hover,
+.bar-row.act {
+  background: var(--pale);
+  transform: translateX(4px);
+}
+
+.bar-track {
+  height: 14px;
+  background: var(--track);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  transition:
+    width 0.8s var(--ease-out),
+    filter 0.2s ease;
+}
+
+.bar-row:hover .bar-fill,
+.bar-row.act .bar-fill {
+  filter: brightness(1.06) saturate(1.15);
+}
+
+.bar-row > span:last-child {
+  text-align: right;
+  font-weight: 600;
+}
+
+.cat-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.details-card tbody tr {
+  transition:
+    background-color 0.18s ease,
+    transform 0.18s var(--ease-out);
+}
+
+.details-card tbody tr.has-data {
+  cursor: pointer;
+}
+
+.details-card tbody tr.has-data:hover,
+.details-card tbody tr.act {
+  background: var(--pale);
+}
+
+.details-card tbody tr.has-data:hover .cat-dot,
+.details-card tbody tr.act .cat-dot {
+  transform: scale(1.25);
+}
+
+.trend-down {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.trend-up {
+  color: #976018;
+  font-weight: 600;
+}
+
+.trend-flat {
+  color: var(--muted);
+}
+
+.breakdown-tip {
+  position: fixed;
+  pointer-events: none;
+  background: var(--ink);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.45;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  z-index: 900;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(33, 63, 52, 0.2);
+}
+
+@media (max-width: 960px) {
+  .breakdown-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .heading-controls {
+    width: 100%;
+  }
+
+  .period-select,
+  .date-pill {
+    flex: 1 1 180px;
+  }
+
+  .donut-wrap {
+    justify-content: center;
+  }
+
+  .bar-row {
+    grid-template-columns: 106px minmax(0, 1fr) 44px;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tracker-main .eyebrow,
+  .tracker-main .page-heading,
+  .breakdown-grid .card,
+  .details-card,
+  .tracker-main .callout,
+  .donut {
+    animation: none;
+  }
+
+  .tracker-main .card,
+  .tracker-main .callout,
+  .period-select,
+  .date-pill,
+  .legend-item,
+  .bar-row,
+  .bar-fill,
+  .donut path,
+  .donut circle.donut-ring {
+    transition: none;
+  }
+
+  .tracker-main .card:hover,
+  .tracker-main .callout:hover,
+  .period-select:hover,
+  .date-pill:hover,
+  .legend-item:hover,
+  .legend-item.act,
+  .bar-row:hover,
+  .bar-row.act {
+    transform: none;
+  }
+}

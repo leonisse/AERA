@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="local-guard.js"></script>
+    <script src="pageTransition.js"></script>
+    <title>Make the invisible visible. | AERA</title>
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <link rel="stylesheet" href="trackerShared.css" />
+    <link rel="stylesheet" href="CarbonCalculator.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"S
+    />
+  </head>
+  <body data-page="calculator">
+    <div id="header-placeholder"></div>
+    <div id="tracker-nav-placeholder"></div>
+    <main class="tracker-main">
+      <p class="eyebrow">Tracker / Calculator</p>
+      <div class="page-heading">
+        <div>
+          <h1>Make the invisible visible.</h1>
+          <p class="subtitle">
+            Estimate the footprint of your everyday activities. A starting point, not a judgment.
+          </p>
+        </div>
+        <button class="btn" id="useLogged">↶ &nbsp; Use my logged activities</button>
+      </div>
+      <div class="two-column">
+        <div>
+          <section class="card">
+            <h2>Your everyday, estimated</h2>
+            <div
+              class="category-tabs"
+              id="calculatorTabs"
+              role="tablist"
+              aria-label="Calculator categories"
+            ></div>
+            <hr class="divider" />
+            <h2 class="step-title">
+              <span id="stepTitle">Transportation</span>
+            </h2>
+            <p class="muted" id="stepDescription">
+              Tell us about a typical week of getting around.
+            </p>
+            <form id="calculatorForm">
+              <div id="calculatorFields" class="fields"></div>
+            </form>
+          </section>
+        </div>
+        <aside>
+          <section class="card">
+            <h2>Monthly footprint</h2>
+            <span class="badge" id="estimateBadge">ESTIMATE PREVIEW</span>
+            <div class="footprint-number"><span id="monthlyTotal">0</span> kg CO₂e</div>
+            <p class="muted" id="estimateCaption">Estimated monthly footprint</p>
+            <hr class="divider" />
+            <div id="breakdown"></div>
+            <div class="notice small" role="status" id="calculatorNotice"></div>
+            <p class="small">
+              Using the category factors supplied for AERA. Actual emissions vary by activity.
+            </p>
+          </section>
+          <details>
+            <summary>How we calculate your footprint ↗</summary>
+            <p>
+              Daily estimates × days in the current month. Car, motorcycle and taxi: distance ×
+              trips × factor ÷ people sharing the trip. Public transport: distance × trips × the
+              supplied per-passenger factor. Electricity: kWh × 0.70. Food and waste use weight in
+              kg; grams are divided by 1,000. Beverages use litres (L); millilitres are divided by
+              1,000. Food servings require a weight per serving. Purchases
+              use items or kg according to the category. These are the factors supplied for AERA,
+              not independently verified regional factors.
+            </p>
+          </details>
+        </aside>
+      </div>
+    </main>
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+    <script src="trackerNav.js"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="CarbonCalculator.js"></script>
+  </body>
+</html>

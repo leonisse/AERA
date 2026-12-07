@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="local-guard.js"></script>
+    <script src="pageTransition.js"></script>
+    <title>Tracker | AERA</title>
+    <link rel="stylesheet" href="headerNav.css"/>
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <link rel="stylesheet" href="trackerShared.css" />
+    <link rel="stylesheet" href="ActivityTracking.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-page="tracking">
+    <div id="header-placeholder"></div>
+    <div id="tracker-nav-placeholder"></div>
+    <main class="tracker-main">
+      <p class="eyebrow">Tracker / <span data-member-only>Log activity</span><span data-admin-only hidden>Inputs</span></p>
+      <div class="page-heading">
+        <div>
+          <h1>
+            <span data-member-only>Every small choice counts.</span
+            ><span data-admin-only hidden>Tracker inputs.</span>
+          </h1>
+          <p class="subtitle">
+            <span data-member-only
+              >Choose any category and log one activity. You do not need to complete the others.</span
+            ><span data-admin-only hidden
+              >Review the categories, fields and emission factors members use. Admin accounts can try
+              the inputs but cannot log activities.</span
+            >
+          </p>
+        </div>
+      </div>
+      <div
+        class="category-tabs"
+        id="activityTabs"
+        role="tablist"
+        aria-label="Activity category"
+      ></div>
+      <div class="two-column log-layout">
+        <section class="card">
+          <h2 id="logTitle">Log transportation</h2>
+          <p class="muted form-intro" id="logDescription">Where did today take you?</p>
+          <form id="activityForm">
+            <div class="fields">
+              <div class="field" data-member-only>
+                <label for="activityDate">Activity date</label
+                ><input id="activityDate" type="date" required />
+              </div>
+              <div class="field">
+                <label for="activityType" id="typeLabel">Travel mode</label
+                ><select id="activityType" required></select>
+              </div>
+              <div class="field">
+                <label for="quantity" id="quantityLabel">Distance</label
+                ><input
+                  id="quantity"
+                  type="number"
+                  min="0.01"
+                  max="1000000"
+                  step="any"
+                  
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="unit">Unit</label
+                ><select id="unit" required></select>
+              </div>
+              <div class="field" id="tripsField" hidden>
+                <label for="trips">Number of trips</label
+                ><input id="trips" type="number" min="1" step="1"  required disabled />
+              </div>
+              <div class="field" id="passengersField" hidden>
+                <label for="passengers">People sharing the trip (including you)</label
+                ><input
+                  id="passengers"
+                  type="number"
+                  min="1"
+                  step="1"
+                  
+                  required
+                  disabled
+                />
+              </div>
+              <div class="field" id="servingField" hidden>
+                <label for="servingGrams">Weight per serving (g)</label
+                ><input
+                  id="servingGrams"
+                  type="number"
+                  min="0.01"
+                  step="any"
+                  required
+                  disabled
+                  
+                />
+              </div>
+              <div class="field full" data-member-only>
+                <label for="activityNote">Activity note (optional)</label
+                ><input
+                  id="activityNote"
+                  maxlength="200"
+                  
+                />
+              </div>
+            </div>
+            <div class="form-bottom">
+              <span class="small">Using your AERA category factors.</span
+              ><button type="submit" class="btn primary" id="logButton" data-member-only>
+                ＋ &nbsp; Log activity
+              </button>
+            </div>
+            <div id="logNotice" class="notice" role="status"></div>
+          </form>
+        </section>
+        <aside>
+          <section class="card">
+            <span class="badge">Estimated impact</span>
+            <div class="footprint-number"><span id="activityImpact">0.000</span> kg CO₂e</div>
+            <p class="muted" id="impactDescription">0 km · Motorcycle</p>
+            <hr class="divider" />
+            <h3>A lighter way to get there.</h3>
+            <p class="muted" id="impactTip">
+              Small changes can add up. Compare your options as you log.
+            </p>
+          </section>
+          <div class="callout" data-member-only>
+            <span>♧</span>
+            <div>
+              <h3>Make logging a habit</h3>
+              <p id="habitText">Every activity is another step toward understanding your impact.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <section class="card recent-card" data-member-only>
+        <h2>Today’s recent activities</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Activity</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Emissions</th><th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="recentActivities"></tbody>
+          </table>
+        </div>
+        <a class="summary-link" href="ActivityHistory.html">View all activity history →</a>
+      </section>
+    </main>
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+    <script src="trackerNav.js"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="ActivityTracking.js"></script>
+    <dialog class="logged-dialog" id="loggedDialog" aria-labelledby="loggedTitle" aria-describedby="loggedMessage">
+      <span class="logged-check" aria-hidden="true">✓</span>
+      <h2 id="loggedTitle">Activity logged</h2>
+      <p id="loggedMessage">Your entry is saved in Activity History.</p>
+      <form method="dialog"><button class="btn primary" autofocus>Done</button></form>
+    </dialog>
+    <dialog id="recentViewDialog" aria-label="Activity details"><div id="recentDetails"></div><form method="dialog"><button class="btn">Close</button></form></dialog>
+    <dialog id="recentDeleteDialog" aria-labelledby="recentDeleteTitle"><h2 id="recentDeleteTitle">Delete this activity?</h2><p>This removes the record from recent activities and history.</p><form method="dialog"><button class="btn" value="cancel">Keep activity</button> <button class="btn primary" value="delete">Delete activity</button></form></dialog>
+  </body>
+</html>

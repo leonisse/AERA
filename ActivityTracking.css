@@ -1,0 +1,66 @@
+                                                                            
+.log-layout {
+  grid-template-columns: minmax(0, 1fr) 382px;
+}
+.form-intro {
+  margin: -16px 0 24px;
+}
+.recent-card {
+  margin-top: 28px;
+}
+.recent-card td:last-child {
+  color: var(--green);
+}
+.recent-actions {
+  white-space: nowrap;
+}
+#logNotice:empty {
+  display: none;
+}
+.log-layout aside h3 {
+  margin-top: 0;
+}
+.log-layout aside .muted {
+  font-size: 14px;
+}
+@media (max-width: 1000px) {
+  .log-layout {
+    grid-template-columns: minmax(0, 1fr) 300px;
+  }
+}
+@media (max-width: 960px) {
+  .log-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.logged-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  box-sizing: border-box;
+  width: min(360px, calc(100vw - 32px));
+  padding: 32px;
+  text-align: center;
+  color: #203e32;
+  background: #fff;
+  border: 1px solid #d5e2d3;
+  border-radius: 22px;
+  box-shadow: 0 18px 64px #193d3133;
+}
+.logged-dialog::backdrop { background: #162e2666; }
+.logged-check {
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e5f3e5;
+  color: #286545;
+  font-size: 24px;
+}
+.logged-dialog h2 { font-size: 1.4rem; margin-bottom: 8px; }
+.logged-dialog p { color: #56695b; line-height: 1.5; margin-bottom: 24px; }
+.logged-dialog button { width: 100%; justify-content: center; }
+.logged-dialog button:focus-visible { outline: 3px solid #78a88b; outline-offset: 3px; }
