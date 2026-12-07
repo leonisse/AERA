@@ -1,0 +1,29 @@
+[
+    {
+        "id": "ch-1796487874293",
+        "title": "Trial",
+        "icon": "🚲",
+        "cat": "Transportation",
+        "scope": "global",
+        "country": "",
+        "province": "",
+        "creatorId": "admin",
+        "type": "activity_days",
+        "avoidCategory": "",
+        "avoidType": "",
+        "target": 5,
+        "points": 150,
+        "badge": {
+            "icon": "🌱",
+            "title": "Green Habit Builder"
+        },
+        "start": "2026-12-06",
+        "end": "2026-12-12",
+        "desc": "Trial",
+        "rules": [
+            "Log qualifying activities in the Tracker on or after the day you join.",
+            "Reach 5 verified activity days between Dec 6, 2026 and Dec 12, 2026.",
+            "Open to all AERA members."
+        ]
+    }
+]

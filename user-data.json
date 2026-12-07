@@ -1,0 +1,56 @@
+{
+    "users": {
+        "80c11d73-5c86-4369-ae17-ea14bbbbae63": {
+            "aera.activities.v1.80c11d73-5c86-4369-ae17-ea14bbbbae63": {
+                "value": [
+                    {
+                        "id": "2c8d39bc-9f83-4515-9f33-6db53cd81185",
+                        "category": "Waste",
+                        "type": "Food Waste",
+                        "quantity": 1,
+                        "unit": "kg",
+                        "date": "2026-12-04",
+                        "note": "",
+                        "trips": 0,
+                        "passengers": 0,
+                        "servingGrams": 0,
+                        "factorVersion": "aera-factors-v2",
+                        "factor": 0.5,
+                        "emissions": 0.5
+                    },
+                    {
+                        "id": "09497941-5321-4e63-a002-9777651246af",
+                        "category": "Energy",
+                        "type": "Daily Electricity Usage",
+                        "quantity": 4,
+                        "unit": "kWh",
+                        "date": "2026-12-02",
+                        "note": "",
+                        "trips": 0,
+                        "passengers": 0,
+                        "servingGrams": 0,
+                        "factorVersion": "aera-factors-v2",
+                        "factor": 0.7,
+                        "emissions": 2.8
+                    },
+                    {
+                        "id": "5cfea9b5-ae80-406f-8bf5-f5376247d9ac",
+                        "category": "Transportation",
+                        "type": "Tricycle",
+                        "quantity": 2,
+                        "unit": "km",
+                        "date": "2026-11-25",
+                        "note": "",
+                        "trips": 1,
+                        "passengers": 1,
+                        "servingGrams": 0,
+                        "factorVersion": "aera-factors-v2",
+                        "factor": 0.266,
+                        "emissions": 0.532
+                    }
+                ],
+                "updatedAt": 1796436090344
+            }
+        }
+    }
+}
