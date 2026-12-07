@@ -1,0 +1,636 @@
+{
+  "categories": [
+    "Transportation",
+    "Energy Conservation",
+    "Food and Nutrition",
+    "Sustainable Shopping",
+    "Waste Management"
+  ],
+  "articleCategories": [
+    "Climate Basics",
+    "Sustainable Living",
+    "Transportation",
+    "Energy Conservation",
+    "Food and Nutrition",
+    "Sustainable Shopping",
+    "Waste Management"
+  ],
+  "articles": [
+    {
+      "id": "buy-less-choose-better",
+      "cat": "Sustainable Shopping",
+      "date": "2026-11-16",
+      "author": "AERA Editorial Team",
+      "title": "Buy Less, Choose Better",
+      "summary": "Everything we buy carries the emissions of making and shipping it. Four habits that shrink that hidden footprint.",
+      "refs": [
+        {
+          "t": "IPCC (2022). Climate Change 2022: Mitigation of Climate Change, Working Group III, Sixth Assessment Report.",
+          "u": "https://www.ipcc.ch/report/ar6/wg3/"
+        },
+        {
+          "t": "Republic of the Philippines. Republic Act No. 11898, Extended Producer Responsibility Act of 2022."
+        },
+        {
+          "t": "World Resources Institute & WBCSD. The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard.",
+          "u": "https://ghgprotocol.org/"
+        }
+      ],
+      "body": [
+        [
+          "p",
+          "The footprint of a product starts long before you buy it: mining, manufacturing, packaging and shipping all add emissions. For electronics and clothing, most of the impact happens at the factory, not in use."
+        ],
+        [
+          "h",
+          "A simple order of preference"
+        ],
+        [
+          "ul",
+          [
+            "Refuse what you do not need.",
+            "Reduce what you buy and choose durable items.",
+            "Reuse and buy secondhand first.",
+            "Repair before you replace.",
+            "Recycle what cannot be reused."
+          ]
+        ],
+        [
+          "h",
+          "Everyday moves"
+        ],
+        [
+          "ul",
+          [
+            "Browse ukay-ukay, swaps and resale before buying new.",
+            "Keep phones and laptops longer, and replace batteries instead of devices.",
+            "Choose products with less packaging, and bring your own bag, bottle and container.",
+            "Avoid fast fashion: buy fewer, better pieces you will wear for years.",
+            "Take old electronics to a proper e-waste collection point."
+          ]
+        ],
+        [
+          "p",
+          "Policy is moving in the same direction. The Extended Producer Responsibility Act of 2022 makes large companies responsible for recovering plastic packaging, but personal choices still set the demand."
+        ]
+      ],
+      "minutes": 1,
+      "featured": false
+    },
+    {
+      "id": "eating-lighter-footprint",
+      "cat": "Food and Nutrition",
+      "date": "2026-11-09",
+      "author": "AERA Editorial Team",
+      "title": "Eating for a Lighter Footprint",
+      "summary": "Food accounts for about a third of global emissions. Here is how to shrink yours without giving up good nutrition.",
+      "refs": [
+        {
+          "t": "Crippa, M. et al. (2021). Food systems are responsible for a third of global anthropogenic GHG emissions. Nature Food, 2, 198–209.",
+          "u": "https://doi.org/10.1038/s43016-021-00225-9"
+        },
+        {
+          "t": "Poore, J. & Nemecek, T. (2018). Reducing food's environmental impacts through producers and consumers. Science, 360(6392), 987–992.",
+          "u": "https://doi.org/10.1126/science.aaq0216"
+        },
+        {
+          "t": "IPCC (2022). Climate Change 2022: Mitigation of Climate Change, Working Group III, Sixth Assessment Report.",
+          "u": "https://www.ipcc.ch/report/ar6/wg3/"
+        }
+      ],
+      "body": [
+        [
+          "p",
+          "A 2021 study in Nature Food estimated that food systems are responsible for about a third of global human-caused greenhouse gas emissions, from farming and land use through to transport, packaging and waste."
+        ],
+        [
+          "h",
+          "Not all foods are equal"
+        ],
+        [
+          "p",
+          "Research by Poore and Nemecek found that animal products, and beef in particular, generally have far higher emissions per kilogram than plant foods. Chicken, fish and eggs sit in between. Legumes, grains, fruits and vegetables are typically the lowest."
+        ],
+        [
+          "h",
+          "Practical swaps"
+        ],
+        [
+          "ul",
+          [
+            "Replace some beef or pork meals with chicken, fish, eggs or legumes.",
+            "Try a meat-free day or two each week and build from there.",
+            "Plan meals and store leftovers so less food is thrown away.",
+            "Buy local and seasonal produce, ideally with little packaging.",
+            "Use leftover rice for sinangag instead of binning it."
+          ]
+        ],
+        [
+          "h",
+          "Keep it nourishing"
+        ],
+        [
+          "p",
+          "Eating more plants does not mean eating less well. Beans, lentils, tofu, eggs and fish are good protein sources. If you have a health condition or special dietary needs, talk to a doctor or dietitian before making big changes."
+        ]
+      ],
+      "minutes": 1,
+      "featured": false
+    },
+    {
+      "id": "reduce-household-electricity",
+      "cat": "Energy Conservation",
+      "date": "2026-11-02",
+      "author": "AERA Editorial Team",
+      "title": "How to Reduce Household Electricity Consumption",
+      "summary": "Where your home's electricity goes and the simple changes that cut both the bill and the emissions.",
+      "refs": [
+        {
+          "t": "Republic of the Philippines. Republic Act No. 11285, Energy Efficiency and Conservation Act (2019)."
+        },
+        {
+          "t": "U.S. Department of Energy. Energy Saver: LED Lighting."
+        },
+        {
+          "t": "World Resources Institute & WBCSD. The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard.",
+          "u": "https://ghgprotocol.org/"
+        }
+      ],
+      "body": [
+        [
+          "p",
+          "A large share of the Philippines' grid power still comes from coal, so electricity you do not use usually means emissions you do not cause. It also lowers your bill, which makes this a rare win-win."
+        ],
+        [
+          "h",
+          "Know where it goes"
+        ],
+        [
+          "p",
+          "Air conditioning, refrigeration, water heating, lighting and entertainment make up most household use. Your monthly bill shows kilowatt-hours (kWh), the number AERA's Energy category uses."
+        ],
+        [
+          "h",
+          "Actions that work"
+        ],
+        [
+          "ul",
+          [
+            "Set the aircon near 25 °C and add a fan. Clean the filters regularly.",
+            "Choose an inverter model and an appliance with a good energy label when you replace one.",
+            "Swap old bulbs for LEDs, which use at least 75% less energy.",
+            "Unplug chargers and switch off standby devices.",
+            "Wash full loads, and air-dry clothes in the sun.",
+            "Keep the fridge closed, full but not packed, and away from heat."
+          ]
+        ],
+        [
+          "h",
+          "Track it"
+        ],
+        [
+          "p",
+          "Log your daily or monthly kWh in the Tracker. Seeing the number next to your other activities makes it easy to notice what changes it. The Energy Efficiency and Conservation Act of 2019 is the national framework behind efficiency standards and labelling."
+        ]
+      ],
+      "minutes": 1,
+      "featured": false
+    },
+    {
+      "id": "waste-segregation",
+      "cat": "Waste Management",
+      "date": "2026-10-26",
+      "author": "AERA Editorial Team",
+      "title": "Proper Waste Segregation",
+      "summary": "How to sort household waste, why it cuts methane, and what the law expects of households.",
+      "refs": [
+        {
+          "t": "Republic of the Philippines. Republic Act No. 9003, Ecological Solid Waste Management Act of 2000."
+        },
+        {
+          "t": "Republic of the Philippines. Republic Act No. 11898, Extended Producer Responsibility Act of 2022."
+        },
+        {
+          "t": "IPCC (2022). Climate Change 2022: Mitigation of Climate Change, Working Group III, Sixth Assessment Report.",
+          "u": "https://www.ipcc.ch/report/ar6/wg3/"
+        }
+      ],
+      "body": [
+        [
+          "p",
+          "Republic Act No. 9003, the Ecological Solid Waste Management Act, requires waste to be segregated at source. Sorting at home is the first and most useful step in a waste system that works."
+        ],
+        [
+          "h",
+          "Why it helps the climate"
+        ],
+        [
+          "p",
+          "Food and garden waste that ends up in a dump decomposes without oxygen and releases methane, a greenhouse gas roughly 28 times more potent than CO₂ over 100 years. Composting or collecting organic waste separately avoids much of that. Recycling materials also saves the energy needed to make new ones."
+        ],
+        [
+          "h",
+          "The four usual streams"
+        ],
+        [
+          "ul",
+          [
+            "Biodegradable: food scraps, garden waste.",
+            "Recyclable: clean paper, cardboard, plastic bottles, glass and metal cans.",
+            "Residual: items that cannot be recycled or composted.",
+            "Special or hazardous: batteries, bulbs, electronics, medical waste."
+          ]
+        ],
+        [
+          "h",
+          "How to start"
+        ],
+        [
+          "ul",
+          [
+            "Set up separate containers, even just two or three.",
+            "Rinse containers and flatten boxes before storing them.",
+            "Keep wet food waste away from paper so recyclables stay clean.",
+            "Bring recyclables to your barangay facility or a junk shop.",
+            "Take batteries and e-waste to a proper drop-off."
+          ]
+        ],
+        [
+          "p",
+          "Collection schedules and accepted materials differ between cities and barangays, so check with your local government unit. Under the Extended Producer Responsibility Act of 2022, large companies must also take responsibility for plastic packaging, which will make recovery easier over time."
+        ]
+      ],
+      "minutes": 1,
+      "featured": false
+    },
+    {
+      "id": "sustainable-living-philippines",
+      "cat": "Sustainable Living",
+      "date": "2026-10-19",
+      "author": "AERA Editorial Team",
+      "title": "Sustainable Living in the Philippines",
+      "summary": "Practical, local ways to live lightly: from the barangay materials recovery facility to the wet market.",
+      "refs": [
+        {
+          "t": "Republic of the Philippines (2021). Nationally Determined Contribution, submitted to the UNFCCC by the Climate Change Commission."
+        },
+        {
+          "t": "Germanwatch. Global Climate Risk Index (annual editions)."
+        },
+        {
+          "t": "Republic of the Philippines. Republic Act No. 9003, Ecological Solid Waste Management Act of 2000."
+        }
+      ],
+      "body": [
+        [
+          "p",
+          "The Philippines is frequently ranked among the countries most exposed to climate hazards such as typhoons, flooding and sea-level rise. That makes reducing emissions and building resilience a local concern, not a distant one."
+        ],
+        [
+          "h",
+          "National direction"
+        ],
+        [
+          "p",
+          "In its 2021 Nationally Determined Contribution, the Philippines set out a projected 75% reduction in greenhouse gas emissions by 2030 compared with a business-as-usual scenario, with most of that conditional on international support. National targets only work when daily habits move too."
+        ],
+        [
+          "h",
+          "Habits that fit local life"
+        ],
+        [
+          "ul",
+          [
+            "Use public transport or a tricycle for short hops instead of a private car.",
+            "Bring a reusable bag or bayong to the wet market, and skip extra plastic.",
+            "Think twice about single-use sachets and buy refills or larger sizes where possible.",
+            "Segregate waste at home and bring recyclables to your barangay materials recovery facility or a junk shop.",
+            "Save electricity: use a fan with the aircon, switch to LED and unplug idle devices.",
+            "Eat local and in season, and finish the rice you cook."
+          ]
+        ],
+        [
+          "h",
+          "Community matters"
+        ],
+        [
+          "p",
+          "Many solutions are shared ones: a barangay composting or recovery facility, a neighbourhood swap, a tree-planting day. Ask your barangay or local government unit what programmes already exist and join one."
+        ]
+      ],
+      "minutes": 1,
+      "featured": false
+    },
+    {
+      "id": "transportation-emissions",
+      "cat": "Transportation",
+      "date": "2026-10-12",
+      "author": "AERA Editorial Team",
+      "title": "How Transportation Contributes to Carbon Emissions",
+      "summary": "Why getting around is one of the largest sources of emissions, and which everyday trips are easiest to change.",
+      "refs": [
+        {
+          "t": "International Energy Agency. Transport (energy system overview and tracking).",
+          "u": "https://www.iea.org/energy-system/transport"
+        },
+        {
+          "t": "IPCC (2022). Climate Change 2022: Mitigation of Climate Change, Working Group III, Sixth Assessment Report.",
+          "u": "https://www.ipcc.ch/report/ar6/wg3/"
+        },
+        {
+          "t": "Department of Transportation (Philippines). Public Utility Vehicle Modernization Program."
+        }
+      ],
+      "body": [
+        [
+          "p",
+          "Transport is one of the largest sources of energy-related CO₂, roughly a fifth to a quarter of the global total according to the International Energy Agency, and most of it comes from road vehicles."
+        ],
+        [
+          "h",
+          "Why vehicles emit so much"
+        ],
+        [
+          "p",
+          "Petrol and diesel engines release CO₂ every time fuel burns. Burning a litre of petrol releases roughly 2.3 kg of CO₂, so a fuel-hungry trip adds up quickly. Congestion, idling and cold starts make it worse."
+        ],
+        [
+          "h",
+          "Why occupancy matters"
+        ],
+        [
+          "p",
+          "What counts for you is your share of a trip. A jeepney, bus or UV Express spreads one vehicle's emissions across many passengers. A private car with one person carries all of it, and splitting the ride with others divides it. Walking and cycling produce no tailpipe emissions at all."
+        ],
+        [
+          "h",
+          "The Philippine context"
+        ],
+        [
+          "p",
+          "Public transport is how many Filipinos already travel, and the national Public Utility Vehicle Modernization Program aims to replace older vehicles with cleaner models, including electric units. Where good public transport exists, using it is usually the biggest lever you have."
+        ],
+        [
+          "h",
+          "Easy wins"
+        ],
+        [
+          "ul",
+          [
+            "Choose public transport for regular commutes.",
+            "Walk or cycle trips that are short and safe.",
+            "Carpool, and combine errands into one trip.",
+            "Keep tyres properly inflated and avoid idling.",
+            "If you can, work from home some days."
+          ]
+        ]
+      ],
+      "minutes": 1,
+      "featured": false
+    },
+    {
+      "id": "understanding-carbon-footprint",
+      "cat": "Climate Basics",
+      "featured": true,
+      "date": "2026-10-05",
+      "author": "AERA Editorial Team",
+      "title": "Understanding Your Carbon Footprint",
+      "summary": "What a carbon footprint is, where yours comes from, and how to use the number without being overwhelmed by it.",
+      "image": "",
+      "refs": [
+        {
+          "t": "IPCC (2023). Climate Change 2023: Synthesis Report, Sixth Assessment Report.",
+          "u": "https://www.ipcc.ch/report/ar6/syr/"
+        },
+        {
+          "t": "World Resources Institute & WBCSD. The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard.",
+          "u": "https://ghgprotocol.org/"
+        },
+        {
+          "t": "IPCC (2022). Climate Change 2022: Mitigation of Climate Change, Working Group III, Sixth Assessment Report.",
+          "u": "https://www.ipcc.ch/report/ar6/wg3/"
+        }
+      ],
+      "body": [
+        [
+          "p",
+          "A carbon footprint is the total amount of greenhouse gases caused by your activities. It is usually written in CO₂e, or carbon dioxide equivalent, which lets gases such as methane and nitrous oxide be compared with carbon dioxide on one scale."
+        ],
+        [
+          "h",
+          "Why it matters"
+        ],
+        [
+          "p",
+          "Burning fossil fuels, clearing land and farming release heat-trapping gases. The IPCC's Sixth Assessment Report concludes that human activity has unequivocally warmed the climate, with global surface temperature around 1.1 °C above 1850–1900 levels in 2011–2020. Individual footprints are small next to that, but millions of everyday decisions shape demand for energy, transport, food and goods."
+        ],
+        [
+          "h",
+          "Where your footprint comes from"
+        ],
+        [
+          "p",
+          "For most people it falls into five everyday areas, the same five AERA tracks:"
+        ],
+        [
+          "ul",
+          [
+            "Transportation: how you get around.",
+            "Energy: electricity and fuel at home.",
+            "Food: what you eat and how much is wasted.",
+            "Waste: what you throw away and how it is handled.",
+            "Shopping: the things you buy."
+          ]
+        ],
+        [
+          "h",
+          "How it is estimated"
+        ],
+        [
+          "p",
+          "Most calculators multiply an amount of activity by an emission factor, for example kilometres travelled times kilograms of CO₂e per kilometre. Factors differ by country, fuel type and electricity mix, so any personal figure is an estimate. It is best for spotting patterns and comparing choices, not for exact accounting."
+        ],
+        [
+          "h",
+          "Using the number well"
+        ],
+        [
+          "ul",
+          [
+            "Find your biggest category first. That is where a change counts most.",
+            "Change one habit at a time, then check the effect.",
+            "Compare yourself with your own past months, not with other people. Households and access to transport differ widely."
+          ]
+        ]
+      ],
+      "minutes": 1
+    }
+  ],
+  "calculations": {
+    "title": "How AERA calculates your footprint.",
+    "subtitle": "Every formula, unit conversion, and emission factor used across AERA—backed by international GHG standards, Life Cycle Assessment (LCA) studies, and Philippine datasets.",
+    "methodology": "All estimates follow the standard Greenhouse Gas Protocol formula **Emissions (kg CO₂e) = Activity Data × Emission Factor**. Figures are standardized approximations designed to help you spot trends and compare everyday habits.",
+    "categories": [
+      {
+        "cat": "Transportation",
+        "summary": "Calculates travel emissions from distance, trip count, and mode-specific emission factors. Private vehicles divide total vehicle emissions among passengers, while public transit uses fixed per-passenger rates based on typical occupancy.",
+        "formulas": [
+          {
+            "label": "Private Vehicles (Car, Motorcycle, Taxi)",
+            "eq": "CO₂e (kg) = Distance (km) × Trips × Emission Factor ÷ Passengers",
+            "note": "Sharing a ride splits the vehicle's fixed fuel burn among all riders. Distance entered in miles is converted using 1 mile = 1.609344 km."
+          },
+          {
+            "label": "Public Transport (Tricycle, Jeepney, Bus, UV/Van)",
+            "eq": "CO₂e (kg) = Distance (km) × Trips × Per-Passenger Emission Factor",
+            "note": "Public transit runs on set routes regardless of a single rider, so its factor already reflects typical passenger loads (no further division)."
+          }
+        ],
+        "notes": [
+          "Private car and motorcycle emissions follow the GHG Protocol Scope 3 activity-data equation with occupancy-based allocation.",
+          "Philippine jeepney and tricycle factors reflect local fleet fuel efficiency, stop-and-go urban drive cycles, and typical passenger capacities."
+        ],
+        "refs": [
+          {
+            "cite": "World Resources Institute, & World Business Council for Sustainable Development. (2011). Corporate value chain (Scope 3) accounting and reporting standard. World Resources Institute.",
+            "url": "https://ghgprotocol.org/standards/scope-3-standard"
+          },
+          {
+            "cite": "Department for Energy Security and Net Zero. (2025). Greenhouse gas reporting: Conversion factors 2025. Government of the United Kingdom.",
+            "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2025"
+          },
+          {
+            "cite": "Biona, J. B. M., Culaba, A. B., & Purvis, M. R. I. (2007). Energy use and emissions of two stroke-powered tricycles in Metro Manila. Transportation Research Part D: Transport and Environment, 12(7), 488–497.",
+            "url": "https://doi.org/10.1016/j.trd.2007.06.005"
+          },
+          {
+            "cite": "Blacksmith Institute, & Clean Air Asia. (2017). Alternative technologies for the Philippine utility jeepney: A cost-benefit study. Clean Air Asia.",
+            "url": "https://cleanairasia.org/sites/default/files/2021-05/10.%20Alternative%20Technologies%20for%20the%20Philippines%20Utility%20Jeepney%20-%20A%20Cost-Benefit%20Study.pdf"
+          }
+        ]
+      },
+      {
+        "cat": "Energy",
+        "summary": "Estimates indirect (Scope 2) emissions from purchased household electricity using the GHG Protocol location-based method and Philippine grid carbon intensity.",
+        "formulas": [
+          {
+            "label": "Household Electricity Usage",
+            "eq": "CO₂e (kg) = Electricity Consumed (kWh) × 0.70 kg CO₂e/kWh",
+            "note": "Use kilowatt-hours (kWh) directly from your electric bill, or estimate from appliances via (Watts × Hours) ÷ 1,000."
+          }
+        ],
+        "notes": [
+          "The Philippine Department of Energy's 2022–2024 National Grid Emission Factor (NGEF) reports 0.7310–0.7582 tCO₂/MWh (0.73–0.76 kg CO₂/kWh) for the Luzon-Visayas grid; AERA applies a standardized 0.70 kg CO₂e/kWh baseline."
+        ],
+        "refs": [
+          {
+            "cite": "World Resources Institute, & World Business Council for Sustainable Development. (2015). GHG Protocol Scope 2 guidance: An amendment to the GHG Protocol corporate standard. World Resources Institute.",
+            "url": "https://ghgprotocol.org/scope-2-guidance"
+          },
+          {
+            "cite": "Department of Energy. (2024). National Grid Emission Factor (NGEF). Republic of the Philippines Department of Energy.",
+            "url": "https://doe.gov.ph/national-grid-emission-factor"
+          }
+        ]
+      },
+      {
+        "cat": "Food",
+        "summary": "Converts food weight or meal servings into cradle-to-retail greenhouse gas emissions using Life Cycle Assessment (LCA) factors covering farming, land-use change, feed, processing, transport, and packaging.",
+        "formulas": [
+          {
+            "label": "By Weight (kg or g)",
+            "eq": "CO₂e (kg) = Mass (kg) × Food Emission Factor",
+            "note": "Inputs in grams are converted via Mass (kg) = Grams ÷ 1,000."
+          },
+          {
+            "label": "By Portion / Serving",
+            "eq": "CO₂e (kg) = Servings × (Serving Weight in g ÷ 1,000) × Food Emission Factor",
+            "note": "Converts meal counts into total mass before applying the category's per-kilogram LCA factor."
+          }
+        ],
+        "notes": [
+          "Ruminant meats (beef) carry the highest footprint due to enteric methane and high land/feed demand.",
+          "Pork and poultry have lower impacts because monogastric animals do not produce enteric methane and convert feed more efficiently.",
+          "Plant-based staples, legumes, fruits, and vegetables yield the lowest emissions by avoiding trophic energy loss."
+        ],
+        "refs": [
+          {
+            "cite": "Poore, J., & Nemecek, T. (2018). Reducing food's environmental impacts through producers and consumers. Science, 360(6392), 987–992.",
+            "url": "https://doi.org/10.1126/science.aaq0216"
+          },
+          {
+            "cite": "Clark, M. A., Springmann, M., Hill, J., & Tilman, D. (2019). Multiple health and environmental impacts of foods. Proceedings of the National Academy of Sciences, 116(46), 23357–23362.",
+            "url": "https://doi.org/10.1073/pnas.1906908116"
+          },
+          {
+            "cite": "Ritchie, H., Rosado, P., & Roser, M. (2022). Environmental impacts of food production. Our World in Data.",
+            "url": "https://ourworldindata.org/environmental-impacts-of-food"
+          }
+        ]
+      },
+      {
+        "cat": "Shopping",
+        "summary": "Estimates embodied cradle-to-gate emissions of consumer purchases using representative per-item and per-kilogram LCA proxies across raw material extraction, manufacturing, and distribution.",
+        "formulas": [
+          {
+            "label": "Item-Based Proxy (Apparel, Electronics, Furniture, Retail)",
+            "eq": "CO₂e (kg) = Number of Items × Embodied Emission Factor",
+            "note": "Uses average cradle-to-gate product footprints since consumers rarely have factory-level manufacturing data."
+          },
+          {
+            "label": "Material Weight Proxy (Paper & Plastic Products)",
+            "eq": "CO₂e (kg) = Weight (kg) × Material Emission Factor",
+            "note": "Inputs in grams are divided by 1,000 before multiplying by the material factor."
+          }
+        ],
+        "notes": [
+          "Electronics carry high upstream footprints driven by energy-intensive semiconductor fabrication and circuit board assembly.",
+          "Clothing and footwear footprints reflect fiber production, chemical dyeing, and global shipping."
+        ],
+        "refs": [
+          {
+            "cite": "International Organization for Standardization. (2006). Environmental management — Life cycle assessment — Requirements and guidelines (ISO Standard No. 14044:2006).",
+            "url": "https://www.iso.org/standard/38498.html"
+          },
+          {
+            "cite": "Quantis, & ClimateWorks Foundation. (2018). Measuring fashion: Insights from the environmental impact of the global apparel and footwear industries. One Planet Network.",
+            "url": "https://www.oneplanetnetwork.org/knowledge-centre/resources/measuring-fashion-insights-environmental-impact-global-apparel-and"
+          },
+          {
+            "cite": "Teehan, P., & Kandlikar, M. (2013). Comparing embodied greenhouse gas emissions of modern computing and electronics products. Environmental Science & Technology, 47(9), 3997–4003.",
+            "url": "https://doi.org/10.1021/es303012r"
+          }
+        ]
+      },
+      {
+        "cat": "Waste",
+        "summary": "Quantifies greenhouse gases generated from solid waste disposal, decomposition, and material handling, primarily driven by anaerobic methane (CH₄) release from organic waste and upstream material intensity.",
+        "formulas": [
+          {
+            "label": "Solid Waste Disposal",
+            "eq": "CO₂e (kg) = Waste Mass (kg) × Material Emission Factor",
+            "note": "Inputs in grams are converted to kilograms (g ÷ 1,000) prior to calculation."
+          }
+        ],
+        "notes": [
+          "Biodegradable waste accounts for roughly 52% of Philippine municipal solid waste (DENR-EMB) and releases potent methane gas when decomposing anaerobically in landfills or dumpsites.",
+          "Plastics, metals, glass, and e-waste do not biodegrade into methane, but carry significant disposal, collection, and lost-recovery footprints compared to recycling."
+        ],
+        "refs": [
+          {
+            "cite": "Intergovernmental Panel on Climate Change. (2006). 2006 IPCC guidelines for national greenhouse gas inventories (Vol. 5: Waste, Chapters 2–3). Institute for Global Environmental Strategies.",
+            "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol5.html"
+          },
+          {
+            "cite": "United States Environmental Protection Agency. (2020). Waste Reduction Model (WARM) (Version 15). U.S. EPA Office of Resource Conservation and Recovery.",
+            "url": "https://www.epa.gov/warm"
+          },
+          {
+            "cite": "Department of Environment and Natural Resources — Environmental Management Bureau. (2020). National solid waste management status report (2008–2018). Republic of the Philippines.",
+            "url": "https://eeid.emb.gov.ph/wp-content/uploads/2020/07/SOLIDWASTE-LAYOUT_final.pdf"
+          }
+        ]
+      }
+    ]
+  }
+}

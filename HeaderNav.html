@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aera Navigation</title>
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="navbar-left" href="index.html" aria-label="AERA home">
+        <img src="AeraIcon.png" alt="Aera Icon" class="logo-icon" />
+        <img src="AeraLogo.png" alt="Aera" class="logo-text" />
+      </a>
+
+      <nav class="navbar-center" id="navbarCenter">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="ActivityTracking.html" class="nav-link">Tracker</a>
+        <a href="overview.html" class="nav-link" data-member-only>Analytics</a>
+        <a href="goals.html" class="nav-link" data-member-only>Goals</a>
+        <a href="leaderboard.html" class="nav-link">Community</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="admin.html" class="nav-link" data-admin-only hidden>Dashboard</a>
+      </nav>
+
+      <div class="navbar-right">
+        <div class="profile-menu" id="profileMenu">
+          <div class="profile-avatar" data-bind="initials">A</div>
+          <span class="profile-name" data-bind="firstName"></span>
+          <svg
+            class="dropdown-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+              clip-rule="evenodd"
+            />
+          </svg>
+          <div class="dropdown-content" id="dropdownContent">
+            <a href="profile.html" data-member-only>Profile</a>
+            <a href="account-settings.html">Account settings</a>
+            <a href="privacy-settings.html" data-member-only>Privacy settings</a>
+            <a href="index.html" class="logout-link" data-out>Logout</a>
+          </div>
+        </div>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <div id="ai-assistant-placeholder"></div>
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+  </body>
+</html>

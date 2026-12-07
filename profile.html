@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="pageTransition.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Profile · AERA</title>
+    <link rel="icon" href="AeraIcon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <script defer src="accountNav.js"></script>
+  </head>
+  <body data-page="profile">
+    <div id="header-placeholder" data-load-header></div>
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <div id="account-navigation"></div>
+
+    <main class="main">
+      <div class="ph">
+        <div>
+          <div class="crumb">Account / Profile</div>
+          <h1>Make AERA yours.</h1>
+          <p class="sub">A few details help us make your sustainability journey more relevant.</p>
+        </div>
+        <button class="btn p" id="save" disabled>Save profile</button>
+      </div>
+      <div class="grid" style="--side: 310px">
+        <div class="col">
+          <section class="card">
+            <h2>Personal information</h2>
+            <div class="who">
+              <div>
+                <h3 data-bind="name">Jamie Lee</h3>
+                <p>Member since <span data-bind="since">May 2026</span></p>
+              </div>
+            </div>
+            <div class="two">
+              <div class="fld">
+                <label>Name</label>
+                <input data-k="name" type="text" value="Jamie Lee" />
+              </div>
+              <div class="fld">
+                <label>Email address</label>
+                <input data-k="email" type="email" value="jamie.lee@email.com" />
+              </div>
+            </div>
+            <div class="two">
+              <div class="fld">
+                <label>Province / region</label>
+                <div class="sel">
+                  <select data-k="province">
+                    <option value="" selected>Select your province</option>
+                  </select>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+              </div>
+              <div class="fld">
+                <label for="countrySearch">Country</label>
+                <div class="country-combo">
+                  <input
+                    id="countrySearch"
+                    data-k="country"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="Search country..."
+                    value="Philippines"
+                  />
+                  <svg
+                    class="combo-caret"
+                    viewBox="0 0 24 24"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                  <ul class="country-menu" id="countryMenu" role="listbox" hidden></ul>
+                </div>
+              </div>
+            </div>
+            <p class="hint" style="margin: -6px 0 0">
+              Location helps us use local energy and transport emission factors.
+            </p>
+          </section>
+          <section class="card">
+            <h2>Sustainability preferences</h2>
+            <p class="q">What would you like to focus on?</p>
+            <div class="pills">
+              <button type="button" class="pill on" data-f="Low-carbon travel">
+                Low-carbon travel
+              </button>
+              <button type="button" class="pill on" data-f="Plant-forward eating">
+                Plant-forward eating
+              </button>
+              <button type="button" class="pill" data-f="Mindful shopping">Mindful shopping</button>
+            </div>
+            <div class="two">
+              <div class="fld">
+                <label>Household size</label>
+                <div class="sel">
+                  <select data-k="household">
+                    <option selected>1 person</option>
+                    <option>2 people</option>
+                    <option>3 people</option>
+                    <option>4 people</option>
+                    <option>5+ people</option>
+                  </select>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+              </div>
+              <div class="fld">
+                <label>Preferred units</label>
+                <div class="sel">
+                  <select data-k="units">
+                    <option selected>Metric (kg, km)</option>
+                    <option>Imperial (lb, mi)</option>
+                  </select>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <aside class="col">
+          <section class="card imp">
+            <span class="chip">Your everyday impact</span>
+            <div class="num">
+              <span data-bind="streak">0</span> <span data-bind="daysword">days</span>
+            </div>
+            <p>of showing up for a lighter footprint.</p>
+            <hr />
+            <div class="sv">
+              <div>
+                <b><span data-bind="saved">0</span> kg</b>
+                <p>CO₂e saved in <span data-bind="month">November</span></p>
+              </div>
+              <svg
+                viewBox="0 0 24 24"
+                width="32"
+                height="32"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 21v-9M12 12c0-4-2-6-6-6 0 4 2 6 6 6zM12 14c0-3 2-5 6-5 0 3-2 5-6 5zM6 21h12"
+                />
+              </svg>
+            </div>
+          </section>
+          <div class="note">
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z" />
+              <path d="M9 12l2.2 2.2L15.5 10" />
+            </svg>
+            <div>
+              <h3>Personal, not public</h3>
+              <p>Your location and email are never displayed on your community profile.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="pf">
+      <span>AERA<i>/</i>Breathe easy.</span>
+      <span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span>
+    </footer>
+
+                                        
+    <div id="unsavedModal" class="unsaved-backdrop" aria-hidden="true">
+      <div class="unsaved-dialog" role="dialog" aria-modal="true" aria-labelledby="unsavedTitle">
+        <h3 id="unsavedTitle">Unsaved changes</h3>
+        <p>You have unsaved changes to your profile. If you leave now, your edits will be lost.</p>
+        <div class="unsaved-actions">
+          <button type="button" class="btn" id="keepEditingBtn">Keep editing</button>
+          <button type="button" class="btn danger" id="discardChangesBtn">Discard changes</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="location-data.js?v=20261205-registration-location"></script>
+    <script src="app.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+    <script>
+      (() => {
+        const saveBtn = document.getElementById("save");
+        const modal = document.getElementById("unsavedModal");
+        const keepBtn = document.getElementById("keepEditingBtn");
+        const discardBtn = document.getElementById("discardChangesBtn");
+        if (!saveBtn || !modal) return;
+
+        let baseline = "";
+        let isDirty = false;
+        let pendingUrl = null;
+        let allowLeave = false;
+
+        const getSnapshot = () => {
+          const data = {};
+          document.querySelectorAll("[data-k]").forEach((el) => {
+            data[el.dataset.k] = el.type === "checkbox" ? el.checked : el.value;
+          });
+          data._focus = [...document.querySelectorAll(".pill.on")]
+            .map((b) => b.dataset.f)
+            .sort();
+          return JSON.stringify(data);
+        };
+
+        const setDirty = (dirty) => {
+          isDirty = dirty;
+          saveBtn.disabled = !dirty;
+          saveBtn.classList.toggle("is-dirty", dirty);
+        };
+
+        const syncBaseline = () => {
+          baseline = getSnapshot();
+          setDirty(false);
+        };
+
+        const checkDirty = () => {
+          if (!baseline) return;
+          setDirty(getSnapshot() !== baseline);
+        };
+
+        const openModal = (url) => {
+          pendingUrl = url;
+          modal.setAttribute("aria-hidden", "false");
+          requestAnimationFrame(() => modal.classList.add("is-open"));
+        };
+
+        const closeModal = () => {
+          pendingUrl = null;
+          modal.classList.remove("is-open");
+          modal.setAttribute("aria-hidden", "true");
+        };
+
+        document.querySelector("main")?.addEventListener("input", checkDirty);
+        document.querySelector("main")?.addEventListener("change", checkDirty);
+        document.querySelectorAll(".pill").forEach((pill) => {
+          pill.addEventListener("click", () => setTimeout(checkDirty, 0));
+        });
+
+        saveBtn.addEventListener("click", () => {
+          setTimeout(syncBaseline, 120);
+        });
+
+        document.addEventListener(
+          "click",
+          (e) => {
+            if (!isDirty || allowLeave) return;
+            const link = e.target.closest("a[href]");
+            if (!link) return;
+            const href = link.getAttribute("href");
+            if (!href || href.startsWith("#") || href.startsWith("javascript:")) return;
+            if (link.target === "_blank") return;
+            e.preventDefault();
+            e.stopPropagation();
+            openModal(link.href);
+          },
+          true,
+        );
+
+        window.addEventListener("beforeunload", (e) => {
+          if (!isDirty || allowLeave) return;
+          e.preventDefault();
+          e.returnValue = "";
+        });
+
+        keepBtn?.addEventListener("click", closeModal);
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal) closeModal();
+        });
+
+        discardBtn?.addEventListener("click", () => {
+          const target = pendingUrl;
+          allowLeave = true;
+          setDirty(false);
+          closeModal();
+          if (target) {
+            if (window.AeraTransition) window.AeraTransition.go(target);
+            else window.location.assign(target);
+          }
+        });
+
+        if (window.aeraReady) {
+          window.aeraReady.then(() => setTimeout(syncBaseline, 50));
+        } else {
+          window.addEventListener("load", () => setTimeout(syncBaseline, 50));
+        }
+      })();
+    </script>
+  </body>
+</html>

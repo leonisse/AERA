@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script src="local-guard.js"></script>
+    <script src="pageTransition.js"></script>
+    <title>Overview | AERA</title>
+    <link rel="icon" href="AeraIcon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <link rel="stylesheet" href="trackerShared.css" />
+    <link rel="stylesheet" href="overview.css" />
+  </head>
+  <body data-page="overview">
+    <div id="header-placeholder" data-load-header></div>
+
+    <nav class="tracker-nav" aria-label="Analytics navigation">
+      <div class="tracker-nav-inner">
+        <span class="tracker-label">
+          <span class="tracker-dot" aria-hidden="true"></span>ANALYTICS
+        </span>
+        <a href="overview.html" data-page="overview" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+          </svg>
+          <span>Overview</span>
+        </a>
+        <a href="categbreakdown.html" data-page="category-breakdown">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+            <path d="M22 12A10 10 0 0 0 12 2v10z" />
+          </svg>
+          <span>Category Breakdown</span>
+        </a>
+        <a href="emissiontrends.html" data-page="emission-trends">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+            <polyline points="16 7 22 7 22 13" />
+          </svg>
+          <span>Emission Trends</span>
+        </a>
+        <a href="footprinthistory.html" data-page="footprint-history">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2" />
+          </svg>
+          <span>Footprint History</span>
+        </a>
+        <a href="reports.html" data-page="reports">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 3h9l4 4v14H6z" />
+            <path d="M14 3v5h5M9 13h7M9 17h5" />
+          </svg>
+          <span>Reports</span>
+        </a>
+      </div>
+    </nav>
+
+    <main class="tracker-main">
+      <p class="eyebrow">Analytics / Overview</p>
+      <div class="page-heading">
+        <div>
+          <h1 id="heroTitle">Your footprint at a glance.</h1>
+          <p class="subtitle" id="heroSub">
+            Your everyday choices are adding up. Log activities to see your monthly summary.
+          </p>
+        </div>
+        <div class="date-pill" aria-label="Today's date">
+          <svg
+            class="ic"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
+          <time id="today"></time>
+        </div>
+      </div>
+
+      <section class="stats-grid" aria-label="Monthly summary">
+        <div class="card stat-card featured">
+          <p class="stat-label">Total footprint</p>
+          <strong class="stat-value" id="sTotal">0.0 kg CO₂e</strong>
+          <span class="stat-note" id="sActs">0 activities recorded</span>
+        </div>
+        <div class="card stat-card">
+          <p class="stat-label">Footprint change</p>
+          <strong class="stat-value" id="sRed">—</strong>
+          <span class="stat-note" id="sRedNote">Needs two logged months</span>
+        </div>
+        <div class="card stat-card">
+          <p class="stat-label">Daily average</p>
+          <strong class="stat-value" id="sAvg">0.0 kg</strong>
+          <span class="stat-note" id="sAvgNote">Across the latest month</span>
+        </div>
+        <div class="card stat-card">
+          <p class="stat-label">Days logged</p>
+          <strong class="stat-value" id="sDays">0</strong>
+          <span class="stat-note" id="sDaysNote">Start your logging streak</span>
+        </div>
+      </section>
+
+      <div class="ov-grid">
+        <section class="card chart-card">
+          <h2>Your footprint over time</h2>
+          <p class="card-meta" id="chartMeta">Monthly emissions</p>
+          <div class="chips">
+            <span class="chip" id="chipChange">No trend yet</span>
+            <span class="unit">kg CO₂e / month</span>
+          </div>
+          <div class="chart" id="chart"></div>
+          <p class="fine" id="chartFine">
+            Your logged progress, one everyday choice at a time.
+          </p>
+        </section>
+
+        <section class="card impact-card">
+          <h2>Where your impact comes from</h2>
+          <p class="card-meta" id="impactMeta">All five categories</p>
+          <div class="donut-wrap">
+            <div class="donut" id="donut">
+              <svg viewBox="0 0 260 260" id="svg" role="img" aria-label="Category emissions donut chart"></svg>
+              <div class="donut-center">
+                <strong id="cNum">0.0</strong>
+                <span id="cLbl">kg CO₂e</span>
+              </div>
+            </div>
+            <div class="legend" id="legend"></div>
+          </div>
+          <a class="more" href="categbreakdown.html">
+            See full breakdown
+            <svg
+              class="ic"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+        </section>
+
+        <section class="card diff-card">
+          <h2>A difference you can feel</h2>
+          <div class="diff-row">
+            <div>
+              <div class="diff-val" id="dVal">—</div>
+              <div class="diff-sub" id="dSub">Compare once you have two logged months</div>
+            </div>
+            <span class="pill" id="dPill">Waiting for comparison</span>
+          </div>
+          <p class="fine">
+            An illustrative equivalent, based on AERA’s car emission factor. Your actual impact depends on the activities you change.
+          </p>
+        </section>
+
+        <aside class="callout next-callout">
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M9 4l1.8 4.7L15.5 10.5 10.8 12.3 9 17l-1.8-4.7L2.5 10.5l4.7-1.8zM18 3v4M16 5h4M18 15v4M16 17h4" />
+          </svg>
+          <div>
+            <h3>Your next best step</h3>
+            <p id="nextText">
+              Log your first activity in the Tracker to get a tailored next step.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+
+    <div class="overview-tip" id="tip" role="status" aria-live="polite"></div>
+
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="overview.js"></script>
+  </body>
+</html>

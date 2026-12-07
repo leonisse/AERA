@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="pageTransition.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Privacy settings · AERA</title>
+    <link rel="icon" href="AeraIcon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <script defer src="accountNav.js"></script>
+  </head>
+  <body data-page="privacy">
+    <div id="header-placeholder" data-load-header></div>
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <div id="account-navigation"></div>
+
+    <main class="main">
+      <div class="ph">
+        <div>
+          <div class="crumb">Account / Privacy settings</div>
+          <h1>Your impact. Your privacy.</h1>
+          <p class="sub">Choose what stays personal and what you share with the community.</p>
+        </div>
+        <button class="btn p" id="save">Save privacy settings</button>
+      </div>
+      <div class="grid" style="--side: 337px">
+        <div class="col">
+          <section class="card">
+            <h2>Profile &amp; community</h2>
+            <div class="row">
+              <div>
+                <h3>Show me on the leaderboard</h3>
+                <p>Share your rank and percentage reduction, not your exact emissions.</p>
+              </div>
+              <input
+                class="sw"
+                type="checkbox"
+                data-k="board"
+                aria-label="Show me on the leaderboard"
+                checked
+              />
+            </div>
+            <div class="row">
+              <div>
+                <h3>Share challenge achievements</h3>
+                <p>Let other participants celebrate your milestones.</p>
+              </div>
+              <input
+                class="sw"
+                type="checkbox"
+                data-k="ach"
+                aria-label="Share challenge achievements"
+                checked
+              />
+            </div>
+            <div class="row">
+              <div>
+                <h3>Show my activity history</h3>
+                <p>Allow community members to view individual activity records.</p>
+              </div>
+              <input
+                class="sw"
+                type="checkbox"
+                data-k="hist"
+                aria-label="Show my activity history"
+              />
+            </div>
+          </section>
+          <section class="card">
+            <h2>Data preferences</h2>
+            <div class="row">
+              <div>
+                <h3>Personalized sustainability guidance</h3>
+                <p>Let AERA AI use your activity history to suggest relevant steps.</p>
+              </div>
+              <input
+                class="sw"
+                type="checkbox"
+                data-k="guide"
+                aria-label="Personalized sustainability guidance"
+                checked
+              />
+            </div>
+            <div class="row">
+              <div>
+                <h3>Anonymous product analytics</h3>
+                <p>Help improve AERA with aggregated usage data.</p>
+              </div>
+              <input
+                class="sw"
+                type="checkbox"
+                data-k="anon"
+                aria-label="Anonymous product analytics"
+              />
+            </div>
+            <p class="hint" style="margin: 0">
+              Essential data is used only to calculate your footprint and keep your account secure.
+            </p>
+          </section>
+        </div>
+        <aside class="col">
+          <section class="card side" style="color: var(--g)">
+            <svg
+              viewBox="0 0 24 24"
+              width="32"
+              height="32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z" />
+              <path d="M9 12l2.2 2.2L15.5 10" />
+            </svg>
+            <h2 style="color: var(--t)">Designed around trust.</h2>
+            <p>
+              Your personal data is never sold. You can change your choices or take your data with
+              you, anytime.
+            </p>
+            <hr />
+            <button class="btn s" id="exp" type="button" style="color: var(--t)">
+              <svg
+                viewBox="0 0 24 24"
+                width="16"
+                height="16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+              </svg>
+              Export my data
+            </button>
+            <p class="hint" style="margin-top: 22px">
+              Request a copy of your profile, activities and goals as a CSV file.
+            </p>
+          </section>
+          <div class="note">
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="5" y="11" width="14" height="9" rx="2" />
+              <path d="M8 11V8a4 4 0 018 0v3" />
+            </svg>
+            <div>
+              <h3>You’re in control</h3>
+              <p>Privacy changes apply to future sharing immediately.</p>
+            </div>
+          </div>
+          <a href="#" data-open-terms="privacy" style="font-size: 13px">
+            Read our full Privacy Policy
+            <svg
+              viewBox="0 0 24 24"
+              width="11"
+              height="11"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17L17 7M8 7h9v9" />
+            </svg>
+          </a>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+
+    <script src="termsModal.js?v=20261204-account-sync2"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="location-data.js?v=20261205-registration-location"></script>
+    <script src="app.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+  </body>
+</html>

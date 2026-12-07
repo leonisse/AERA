@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <script src="local-guard.js"></script>
+    <script src="pageTransition.js"></script>
+
+    <title>Log in · AERA</title>
+
+    <link rel="icon" href="AeraIcon.png">
+
+                         
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="login">
+
+    <main class="auth">
+
+                                        
+        <aside class="hero">
+
+            <div class="forest" aria-hidden="true">
+              <div class="sun"></div><i class="cloud c1"></i><i class="cloud c2"></i>
+              <div class="scene" id="scene"></div>
+              <div class="leaves" id="leaves"></div>
+            </div>
+
+            <div>
+                <a class="logo" href="index.html" aria-label="AERA home"><img src="AeraIcon.png" alt=""><img src="AeraLogo.png" alt="AERA"></a>
+            </div>
+
+            <div>
+                <h2 class="tag">
+                    Small steps.<br>
+                    A lighter footprint.
+                </h2>
+
+                <p class="lead">
+                    Understand your impact. Find your next step.<br>
+                    Build a more sustainable everyday with AERA.
+                </p>
+
+                <div class="gnote">
+
+                    <svg viewBox="0 0 24 24"
+                         width="22"
+                         height="22"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+
+                        <path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/>
+                        <path d="M9 12l2.2 2.2L15.5 10"/>
+                    </svg>
+
+                    <div>
+                        <b>A secure space for your progress</b>
+
+                        <p>
+                            Your connection is encrypted.
+                            Only you decide what to share
+                            with the community.
+                        </p>
+                    </div>
+                </div>
+
+                <span class="eye">
+                    Your everyday matters.
+                </span>
+            </div>
+
+        </aside>
+
+                                          
+        <section class="pane">
+
+            <div class="pane-top">
+              <a class="btn s back" href="index.html">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>
+                Back to home
+              </a>
+              <div class="alt">
+                New to AERA?
+
+                <a href="register.html">
+                    Create an account
+
+                    <svg viewBox="0 0 24 24"
+                         width="11"
+                         height="11"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+
+                        <path d="M7 17L17 7M8 7h9v9"/>
+                    </svg>
+                </a>
+            </div>
+            </div>
+
+                               
+            <form class="form"
+                  id="f"
+                  novalidate
+                  data-endpoint="auth/login">
+
+                <span class="chip">
+                    Your next small step
+                </span>
+
+                <h1>Welcome back.</h1>
+
+                <p class="sub">
+                    Let’s pick up where you left off.
+                </p>
+
+                                    
+                <div class="fld">
+
+                    <label for="em">
+                        Email address
+                    </label>
+
+                    <input
+                        id="em"
+                        name="email"
+                        type="email"
+                        placeholder="name@email.com"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                                       
+                <div class="fld">
+
+                    <label for="pw">
+                        Password
+                    </label>
+
+                    <div class="pwd">
+
+                        <input
+                            id="pw"
+                            name="password"
+                            type="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="eyeb"
+                            data-eye
+                            aria-label="Show or hide password">
+
+                            <svg viewBox="0 0 24 24"
+                                 width="18"
+                                 height="18"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.6"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+
+                                <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/>
+                                <circle cx="12"
+                                        cy="12"
+                                        r="2.6"/>
+                            </svg>
+
+                        </button>
+                    </div>
+                </div>
+
+                                                        
+                <div class="rm">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            id="rem"
+                            name="remember"
+                            checked
+                        >
+                        Remember me
+                    </label>
+
+                    <a href="#" id="forgot">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+                                      
+                <p class="err"
+                   id="err"
+                   role="alert"></p>
+
+                                     
+                <button class="btn p" type="submit">
+
+                    <svg viewBox="0 0 24 24"
+                         width="18"
+                         height="18"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+
+                        <path d="M4 12h16M14 6l6 6-6 6"/>
+                    </svg>
+
+                    Log in
+
+                </button>
+
+                                      
+                <p class="mnote">
+                    <b>A secure space for your progress</b>
+                    <br>
+                    Your connection is encrypted.
+                    Only you decide what to share
+                    with the community.
+                </p>
+
+            </form>
+
+                           
+            <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+
+        </section>
+
+    </main>
+
+                                
+    <script src="forestScene.js"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="location-data.js?v=20261205-registration-location"></script>
+    <script src="app.js?v=20261205-challenge-crud-nav"></script>
+
+</body>
+</html>

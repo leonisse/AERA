@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script src="local-guard.js"></script>
+    <script src="pageTransition.js"></script>
+    <title>Footprint History | AERA</title>
+    <link rel="icon" href="AeraIcon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="headerNav.css" />
+    <link rel="stylesheet" href="aiBubble.css" />
+    <link rel="stylesheet" href="trackerNav.css" />
+    <link rel="stylesheet" href="trackerShared.css" />
+    <link rel="stylesheet" href="footprinthistory.css" />
+  </head>
+  <body data-page="footprint-history">
+    <div id="header-placeholder" data-load-header></div>
+
+    <nav class="tracker-nav" aria-label="Analytics navigation">
+      <div class="tracker-nav-inner">
+        <span class="tracker-label">
+          <span class="tracker-dot" aria-hidden="true"></span>ANALYTICS
+        </span>
+        <a href="overview.html" data-page="overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+          </svg>
+          <span>Overview</span>
+        </a>
+        <a href="categbreakdown.html" data-page="category-breakdown">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+            <path d="M22 12A10 10 0 0 0 12 2v10z" />
+          </svg>
+          <span>Category Breakdown</span>
+        </a>
+        <a href="emissiontrends.html" data-page="emission-trends">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+            <polyline points="16 7 22 7 22 13" />
+          </svg>
+          <span>Emission Trends</span>
+        </a>
+        <a href="footprinthistory.html" data-page="footprint-history" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2" />
+          </svg>
+          <span>Footprint History</span>
+        </a>
+        <a href="reports.html" data-page="reports">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 3h9l4 4v14H6z" />
+            <path d="M14 3v5h5M9 13h7M9 17h5" />
+          </svg>
+          <span>Reports</span>
+        </a>
+      </div>
+    </nav>
+
+    <main class="tracker-main">
+      <p class="eyebrow">Analytics / Footprint history</p>
+      <div class="page-heading">
+        <div>
+          <h1>Look back. See how far you’ve come.</h1>
+          <p class="subtitle">
+            Review complete footprint records and compare meaningful periods.
+          </p>
+        </div>
+        <button class="btn" id="export" type="button">
+          <svg
+            class="ic"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Export records
+        </button>
+      </div>
+
+      <section class="card compare-card">
+        <h2>A month-to-month perspective</h2>
+        <div class="cmp-row">
+          <label class="field">
+            <span>Compare period</span>
+            <select id="cmp"></select>
+          </label>
+          <span class="vs">vs.</span>
+          <label class="field">
+            <span>Baseline period</span>
+            <select id="base"></select>
+          </label>
+          <button class="btn primary" id="go" type="button">
+            <svg
+              class="ic"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="17 1 21 5 17 9" />
+              <path d="M3 11V9a4 4 0 0 1 4-4h14" />
+              <polyline points="7 23 3 19 7 15" />
+              <path d="M21 13v2a4 4 0 0 1-4 4H3" />
+            </svg>
+            Compare periods
+          </button>
+        </div>
+        <div class="stats-grid" id="cards"></div>
+      </section>
+
+      <section class="card details-card">
+        <h2>Your footprint archive</h2>
+        <p class="card-meta">
+          Monthly totals reflect your recorded activities and saved estimates.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Period</th>
+                <th>Total footprint</th>
+                <th>Daily average</th>
+                <th>Change vs. prior month</th>
+                <th>Record</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="archive-foot">
+          <span class="small" id="count">0 monthly records</span>
+          <span class="chip" id="statusChip">Up to date</span>
+        </div>
+      </section>
+
+      <aside class="callout">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <line x1="12" y1="16" x2="12" y2="12" />
+          <line x1="12" y1="8" x2="12.01" y2="8" />
+        </svg>
+        <div>
+          <h3>A fair comparison</h3>
+          <p>
+            Daily averages account for different month lengths. Changes in logging frequency can also affect your totals.
+          </p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="pf"><span>AERA<i>/</i>Breathe easy.</span><span>Estimates, not exact measurements. · <a href="resources.html">Help center</a> · <a href="privacy-settings.html">Privacy</a></span></footer>
+
+    <dialog id="dlg">
+      <h2 id="dTitle"></h2>
+      <div id="dBody"></div>
+      <div class="dialog-actions">
+        <a class="btn" id="dLink" href="categbreakdown.html" hidden>See category breakdown</a>
+        <button class="btn primary" id="dClose" type="button">Close</button>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="headernav.js?v=20261205-challenge-crud-nav"></script>
+    <script src="aiBubble.js"></script>
+    <script src="aeraSync.js?v=20261204-central-sync3"></script>
+    <script src="trackerStore.js?v=20261205-challenge-crud-nav"></script>
+    <script src="footprinthistory.js"></script>
+  </body>
+</html>
